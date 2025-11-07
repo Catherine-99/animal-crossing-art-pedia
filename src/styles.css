@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body{
+  margin: 0%;
+  font-family: "Inter", sans-serif;
+  background-color: #FFFFEB;
+}
+
+main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* header section */
+header{
+  background-color: #648758 ;
+  padding: 120px 10%;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+header img{
+  max-width: 50%;
+}
+
+header p{
+  color: #FFFFEB;
+  font-size: 2.2vw;
+  text-align: center;
+  margin: 0%;
+}
+
+#search-bar{
+  position: relative;
+  margin-top: 30px;
+  width: 84%;
+}
+
+#search-bar-input{
+  all: unset;
+  border-radius: 30px;
+  background-color: #FFFFEB;
+  padding: 18px 90px 18px 20px;
+  width: 100%;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+#search-bar button{
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background-color: #648758;
+  color: #FFFFEB;
+  border-radius: 30px;
+  padding: 12px 17px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#search-bar button:hover{
+  background-color: #547146;
+  color: #ffffeb;
+}
+
+#search-bar button:active{
+  background-color: #435c3a;
+  color: #FFFFEB;
+  transform: translateY(-48%);
+}
+
+
+/* card container section */
+
+#card-container{
+  background-color: #FFFFEB;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: -50px;
+  gap: 20px;
+  width: 80%;
+  border-radius: 30px;
+  padding: 32px;
+  justify-content: center;
+}
+
+.display-card{
+  padding: 20px 10px;
+  border-radius: 25px;
+  border: 1px solid #000000;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  min-width: 230px;
+  max-width: 250px;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  transition: transform 0.5s ease;
+}
+
+.display-card h2{ 
+  color: #739267;
+  font-size: 30px;
+  margin: 0px;
+  max-width: 100%;
+  padding-left: 20px;
+}
+
+.display-card p{
+  max-width: 100%;
+  margin-top: 10px;
+  color: #433A2A;
+  font-weight: 600;
+  font-size: 20px;
+  padding-left: 20px;
+}
+
+.display-card img{
+  max-width: 100%;
+}
+
+.display-card:hover{
+  background-color: #F8EEBC ;
+  transform: translateY(-10px);
+}
